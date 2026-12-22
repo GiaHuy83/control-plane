@@ -57,6 +57,7 @@ func Load() (*Config, error) {
 			"file":         strings.TrimRight(strings.TrimSpace(os.Getenv("SVC_FILE_URL")), "/"),
 			"chatbot":      strings.TrimRight(strings.TrimSpace(os.Getenv("SVC_CHATBOT_URL")), "/"),
 			"search":       strings.TrimRight(strings.TrimSpace(os.Getenv("SVC_SEARCH_URL")), "/"),
+			"geo":          strings.TrimRight(strings.TrimSpace(os.Getenv("SVC_GEO_URL")), "/"),
 		},
 	}
 

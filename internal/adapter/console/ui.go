@@ -80,7 +80,7 @@ const consoleHTML = `<!DOCTYPE html>
         <button class="nav-tab active" data-tab="projects" onclick="switchTab('projects')">Projects &amp; Provision</button>
         <button class="nav-tab" data-tab="keys" onclick="switchTab('keys')">API Keys</button>
         <button class="nav-tab" data-tab="config" onclick="switchTab('config')">Tenant Config (AES-256)</button>
-        <button class="nav-tab" data-tab="health" onclick="switchTab('health')">6-Service Health</button>
+        <button class="nav-tab" data-tab="health" onclick="switchTab('health')">7-Service Health</button>
         <button class="nav-tab" data-tab="audit" onclick="switchTab('audit')">Audit Logs</button>
       </div>
       <button class="btn-secondary btn-sm" onclick="logout()">Đăng xuất</button>
@@ -101,7 +101,7 @@ const consoleHTML = `<!DOCTYPE html>
           <div class="toolbar"><h3>Danh sách Projects &amp; Trạng thái Provision</h3><button class="btn-secondary btn-sm" onclick="loadProjects()">Làm mới</button></div>
           <div style="overflow-x:auto">
             <table>
-              <thead><tr><th>Slug / ID</th><th>Tên</th><th>Trạng thái</th><th>Provision 6 Services</th><th>Thao tác</th></tr></thead>
+              <thead><tr><th>Slug / ID</th><th>Tên</th><th>Trạng thái</th><th>Provision 7 Services</th><th>Thao tác</th></tr></thead>
               <tbody id="proj-tbody"></tbody>
             </table>
           </div>
@@ -153,7 +153,7 @@ const consoleHTML = `<!DOCTYPE html>
       <!-- TAB 4: 6-Service Health -->
       <section id="tab-health" class="hidden">
         <div class="panel">
-          <div class="toolbar"><h3>Live Health &amp; Latency của 6 Microservices</h3><button class="btn-primary btn-sm" onclick="loadHealth()">Ping lại toàn bộ</button></div>
+          <div class="toolbar"><h3>Live Health &amp; Latency của 7 Microservices</h3><button class="btn-primary btn-sm" onclick="loadHealth()">Ping lại toàn bộ</button></div>
           <div id="health-grid" class="health-grid"></div>
         </div>
       </section>

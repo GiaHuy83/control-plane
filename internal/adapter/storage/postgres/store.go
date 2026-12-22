@@ -60,7 +60,7 @@ func (s *Store) Migrate(ctx context.Context) error {
 		fmt.Sprintf(`CREATE INDEX IF NOT EXISTS idx_%s_keys_project ON %s (project_id)`, s.schema, s.tbl("api_keys")),
 		fmt.Sprintf(`CREATE TABLE IF NOT EXISTS %s (
 			project_id     TEXT NOT NULL REFERENCES %s (id) ON DELETE CASCADE,
-			service_name   TEXT NOT NULL CHECK (service_name IN ('auth','payment','notification','file','chatbot','search')),
+			service_name   TEXT NOT NULL CHECK (service_name IN ('auth','payment','notification','file','chatbot','search','geo')),
 			status         TEXT NOT NULL DEFAULT 'PENDING' CHECK (status IN ('PENDING','PROVISIONED','FAILED')),
 			external_ref   TEXT NOT NULL DEFAULT '',
 			last_error     TEXT NOT NULL DEFAULT '',

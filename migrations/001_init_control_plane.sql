@@ -30,7 +30,7 @@ CREATE INDEX IF NOT EXISTS idx_cp_api_keys_project ON svc_control_plane.api_keys
 
 CREATE TABLE IF NOT EXISTS svc_control_plane.project_service_states (
     project_id     TEXT NOT NULL REFERENCES svc_control_plane.projects (id) ON DELETE CASCADE,
-    service_name   TEXT NOT NULL CHECK (service_name IN ('auth', 'payment', 'notification', 'file', 'chatbot', 'search')),
+    service_name   TEXT NOT NULL CHECK (service_name IN ('auth', 'payment', 'notification', 'file', 'chatbot', 'search', 'geo')),
     status         TEXT NOT NULL DEFAULT 'PENDING' CHECK (status IN ('PENDING', 'PROVISIONED', 'FAILED')),
     external_ref   TEXT NOT NULL DEFAULT '',
     last_error     TEXT NOT NULL DEFAULT '',

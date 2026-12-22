@@ -17,7 +17,7 @@ const (
 	StateFailed      ServiceStateStatus = "FAILED"
 )
 
-var AllPlatformServices = []string{"auth", "payment", "notification", "file", "chatbot", "search"}
+var AllPlatformServices = []string{"auth", "payment", "notification", "file", "chatbot", "search", "geo"}
 
 type Project struct {
 	ID            string                `json:"id"`
