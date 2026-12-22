@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "control-plane": {
+      "url": "http://localhost:8090/mcp",
+      "headers": {
+        "X-Admin-Token": "cp-super-admin-token-change-me"
+      }
+    }
+  }
+}

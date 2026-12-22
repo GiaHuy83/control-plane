@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: control-plane
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8090"
+      - key: LOG_FORMAT
+        value: json
+      - key: DB_SCHEMA
+        value: svc_control_plane
+      - key: DB_AUTO_MIGRATE
+        value: "true"
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: INTERNAL_ADMIN_SECRET
+        generateValue: true
+      - key: ENCRYPTION_KEY
+        generateValue: true
